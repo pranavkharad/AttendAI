@@ -5,7 +5,7 @@
 AttendAI is a Streamlit-based attendance management application with face-recognition and voice-recognition workflows. It provides separate teacher and student portals, subject management, QR-code quick enrollment, and attendance history backed by Supabase.
 
 - **GitHub Repository:** https://github.com/pranavkharad/AttendAI
-- **Target Live URL:** https://attendai-pranav-kharad.streamlit.app *(verify deployment status before sharing)*
+- **Live URL:** https://attendai-pranav-kharad.streamlit.app/ *(build running on Python 3.12; requires `SUPABASE_URL` and `SUPABASE_KEY` configured in Streamlit Secrets and Supabase schema/RLS setup to load the portals)*
 
 ## Features
 
