@@ -3,6 +3,7 @@ streamlit>=1.53.0
 
 # Utilities
 numpy<2.0.0
+pyarrow<26
 pandas>=2.2.0,<3.0.0
 
 # Face Recognition
