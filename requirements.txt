@@ -1,24 +1,26 @@
-streamlit
-# Utilitites 
-numpy
-pandas
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.53.0
 
-# FACE RECOGNITION
-scikit-learn
+# Utilities
+numpy<2.0.0
+pandas>=2.2.0,<3.0.0
+
+# Face Recognition
+scikit-learn>=1.4.0,<1.8.0
 dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
-
+# Database & Auth
 supabase
 bcrypt
 
-
-
+# QR & Images
 segno
 pillow
 
-
-
-librosa
+# Voice Recognition
+torch==2.5.1+cpu; sys_platform == "linux"
+torch>=2.2.0,<2.6.0; sys_platform != "linux"
+librosa>=0.10.2,<0.11.0
 resemblyzer

@@ -4,17 +4,41 @@ __pycache__/
 .venv/
 venv/
 
-# Streamlit secrets
-.streamlit/secrets.toml
+# Environment variables and secrets
+.env
+.env.*
+*.env
+.streamlit/*
+!.streamlit/config.toml
 
-# Local data and generated files
+# Local databases and exports
 *.db
 *.sqlite
 *.sqlite3
-*.csv
+*.sql.gz
+*.zip
+
+# Biometric / private media and embeddings
 *.wav
 *.mp3
+*.m4a
+*.ogg
+*.flac
+*.webm
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
 *.jpg
 *.jpeg
 *.png
+*.csv
+
+# Preserve legitimate public app assets or sample datasets
+!assets/**
+!sample_data/**
+
+# OS / editor files
 .DS_Store
+.vscode/
